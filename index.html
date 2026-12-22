@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lametón · Heladería artesana en Valencia</title>
+  <meta name="description" content="Helados de fresa, pistacho y chocolate hechos cada mañana en el Cabanyal. Conoce los sabores y el horario de Lametón.">
+  <meta name="theme-color" content="#ffd5df">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23f79932' d='M13 25H51L32 63Z'/%3E%3Ccircle cx='32' cy='19' r='19' fill='%23b20929'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Vercel Web Analytics. Al abrir el archivo localmente no se envían visitas.
+       En Vercel, activa Analytics y vuelve a desplegar en el mismo proyecto. -->
+  <script>
+    if (location.protocol === 'https:') {
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      const analytics = document.createElement('script');
+      analytics.src = '/_vercel/insights/script.js';
+      analytics.defer = true;
+      document.head.appendChild(analytics);
+    }
+  </script>
+</head>
+<body id="inicio">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Símbolos de la heladería. Se reutilizan a lo largo de la página. -->
+  <svg class="simbolos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="estrella" viewBox="0 0 50 50">
+        <path d="M25 1C28 19 31 22 49 25C31 28 28 31 25 49C22 31 19 28 1 25C19 22 22 19 25 1Z"/>
+      </symbol>
+      <symbol id="flecha" viewBox="0 0 24 24">
+        <path d="M12 3v17M4 12l8 8 8-8" stroke="currentColor" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+          <circle cx="12" cy="10" r="2.7"/>
+        </g>
+      </symbol>
+      <symbol id="rayas" viewBox="0 0 82 75">
+        <path d="M69 30Q65 15 62 5M46 47Q28 29 17 24M35 64Q20 62 5 65" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="cabecera marco">
+    <a class="marca" href="#inicio" aria-label="Lametón, inicio">Lametón</a>
+    <nav aria-label="Navegación principal">
+      <a href="#sabores">Sabores</a>
+      <a href="#heladeria">La heladería</a>
+      <a class="boton visita" href="#horario"><svg aria-hidden="true"><use href="#pin"/></svg>Ven a vernos</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section class="portada marco" aria-labelledby="titular">
+      <div class="lema">
+        <p class="etiqueta">Heladería artesana <span>✳</span> Valencia</p>
+        <h1 id="titular">El verano<br>se come<br><em>deprisa.</em></h1>
+        <a class="boton carta" href="#sabores">Ver sabores <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+      </div>
+      <div class="escena">
+        <svg class="sol" viewBox="0 0 500 500" aria-hidden="true">
+          <path d="M468.0 250.0 Q527.9 313.4 446.4 344.6 Q472.8 427.7 385.9 420.4 Q373.7 506.8 298.5 462.5 Q250.0 535.0 201.5 462.5 Q126.3 506.8 114.1 420.4 Q27.2 427.7 53.6 344.6 Q-27.9 313.4 32.0 250.0 Q-27.9 186.6 53.6 155.4 Q27.2 72.3 114.1 79.6 Q126.3 -6.8 201.5 37.5 Q250.0 -35.0 298.5 37.5 Q373.7 -6.8 385.9 79.6 Q472.8 72.3 446.4 155.4 Q527.9 186.6 468.0 250.0Z"/>
+        </svg>
+        <div class="cucurucho" role="img" aria-label="Cucurucho de barquillo con dos bolas de helado de fresa y pistacho"></div>
+        <svg class="rayas" aria-hidden="true"><use href="#rayas"/></svg>
+        <svg class="brillo uno" aria-hidden="true"><use href="#estrella"/></svg>
+        <svg class="brillo dos" aria-hidden="true"><use href="#estrella"/></svg>
+        <svg class="brillo tres" aria-hidden="true"><use href="#estrella"/></svg>
+        <!-- Sello del obrador -->
+        <svg class="sello" viewBox="0 0 144 144" aria-hidden="true">
+          <defs>
+            <path id="circulo" d="M72 72m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/>
+          </defs>
+          <circle cx="72" cy="72" r="70" fill="#aee1ff" stroke="currentColor" stroke-width="2.5"/>
+          <text font-size="15" font-weight="800" letter-spacing="1.5">
+            <textPath href="#circulo" textLength="325"> HECHO A MANO ✳ CADA DÍA ✳</textPath>
+          </text>
+          <ellipse cx="60" cy="59" rx="4.7" ry="11"/>
+          <ellipse cx="83" cy="59" rx="4.7" ry="11"/>
+          <g stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M45 79Q72 89 99 79C94 111 50 111 45 79Z"/>
+            <path d="M68 90C67 111 89 117 94 98L94 86Q83 90 68 90Z" fill="#ff91a9" stroke-width="3"/>
+            <path d="M82 89L82 96M42 82L47 76M96 76L101 82" fill="none" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <div class="franja" aria-hidden="true">
+      <div><span>Fruta de temporada</span><i>✳</i><span>Obrador propio</span><i>✳</i><span>Hecho en Valencia</span><i>✳</i><span>Helado artesano</span><i>✳</i></div>
+    </div>
+
+    <!-- Carta de sabores -->
+    <section id="sabores" class="sabores" aria-labelledby="titulo-sabores">
+      <div class="marco">
+        <p class="etiqueta">En la vitrina</p>
+        <h2 id="titulo-sabores">Los favoritos</h2>
+        <div class="vitrina">
+          <article class="fresa">
+            <div class="bola" role="img" aria-label="Bola de helado rosa con vetas de fresa"></div>
+            <h3>Fresa</h3>
+            <p>Fresas maduras, nata y un toque de limón.</p>
+          </article>
+          <article class="pistacho">
+            <div class="bola" role="img" aria-label="Bola de helado verde con pistachos picados"></div>
+            <h3>Pistacho</h3>
+            <p>Pistacho tostado y una pizca de sal marina.</p>
+          </article>
+          <article class="chocolate">
+            <div class="bola" role="img" aria-label="Bola de helado de chocolate con virutas"></div>
+            <h3>Chocolate</h3>
+            <p>Cacao intenso con virutas de chocolate negro.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- La tienda y su horario -->
+    <section id="heladeria" class="tienda" aria-labelledby="titulo-tienda">
+      <div class="marco local">
+        <div class="fachada" role="img" aria-label="Fachada rosa de Lametón con toldo de rayas, dos sillas rojas y el mar al fondo"></div>
+        <div class="informacion">
+          <p class="etiqueta">La heladería</p>
+          <h2 id="titulo-tienda">A un paso<br>del mar.</h2>
+          <p>En el Cabanyal nos levantamos pronto. Cuando llega el primer bañista, ya hemos tostado el pistacho y llenado la vitrina.</p>
+          <dl id="horario">
+            <dt>Dónde</dt><dd>Plaza del Barquillo, 7<br>El Cabanyal, Valencia</dd>
+            <dt>Horario</dt><dd>Martes a domingo<br>De 12:00 a 22:00</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="marco pie">
+      <a class="marca" href="#inicio">Lametón</a>
+      <small>Proyecto educativo · Heladería y dirección ficticias</small>
+      <a class="arriba" href="#inicio">Volver arriba <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
